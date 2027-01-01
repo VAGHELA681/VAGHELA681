@@ -1,16 +1,35 @@
-## Hi there 👋
+👋 Hi, I'm VAGHELA681!
 
-<!--
-**VAGHELA681/VAGHELA681** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Engineering Learner | Java & Python Programmer
 
-Here are some ideas to get you started:
+Welcome to my GitHub Profile! 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎯 About Me
+
+- 🌱 Learning Java and Python
+- 💻 Practicing Data Structures & Algorithms
+- 📚 Exploring Web Development
+- 🚀 Building coding projects
+
+🛠️ My Skills
+
+- ☕ Java
+- 🐍 Python
+- 🌐 HTML5
+- 🎨 CSS
+- 🔧 Git & GitHub
+
+📂 My Learning Journey
+
+- Java Programming
+- DSA in Java
+- Python Practice
+- Web Development
+
+🌐 Connect With Me
+
+- Instagram: "My Instagram" (https://www.instagram.com/http_manvi05/)
+
+⭐ Thank You for Visiting!
+
+Keep Learning | Keep Coding | Keep Growing! 🚀
